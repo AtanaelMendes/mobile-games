@@ -1,3 +1,37 @@
+# Mobile Games 🎮
+
+**Children's interactive games controlled by body movement**, built with **Flutter/Dart** for Android. The front camera tracks the player's pose in real time, and the games react to how the child moves — no touch required.
+
+## Games
+
+- **Avatar** — mimic the avatar's poses
+- **Balloons** — pop balloons by moving to reach them
+- **Obstacles** — dodge obstacles with your body
+
+## Tech
+
+- Flutter (Dart SDK ≥ 3.13) · Android
+- Camera-based pose detection (pose landmarks processed on-device)
+- Unit/widget tests (`flutter_test`) + Android instrumentation test for the pose landmarker
+- CI with GitHub Actions building the Android APK (Flutter 3.41.7)
+
+## Getting started
+
+```bash
+git clone https://github.com/AtanaelMendes/mobile-games.git
+cd mobile-games
+flutter pub get
+flutter run
+```
+
+> Requires an Android device with a front camera for pose tracking.
+
+## License
+
+GPL-3.0 © Atanael Mendes
+
+---
+
 # Mobile Games
 
 Plataforma Android de jogos de movimento para uma ou duas pessoas. **Balões**, **Avatar** e **Desvio de obstáculos** usam uma câmera do celular e a tela do aparelho ou seu espelhamento manual na TV. Não exige conta, servidor ou internet durante a partida.
